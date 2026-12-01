@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Yusuf Enes Metin
 
-**Backend · Web · Mobile · Linux**
+**🤖 AI · Backend · Web · Mobile · Linux**
 
-I build things end to end, from the database and the server to the screen in your hand.
+I build AI-powered products end to end, from the model and the server to the screen in your hand.
 
 <p>
   <a href="https://www.linkedin.com/in/24yusufenes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:yusufenes4124@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <img src="https://img.shields.io/badge/Discord-0xreisub-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: 0xreisub">
@@ -21,6 +21,8 @@ I build things end to end, from the database and the server to the screen in you
 
 I am a software developer primarily focusing on backend systems, web, mobile, and databases. I am also a hardware enthusiast. Recently, I have stepped out of my comfort zone to dive into the depths of Linux and I am working on system optimization.
 
+These days my main focus is **AI**: putting vision and language models to work inside real products, like reading a photographed menu table into structured data or giving the Linux desktop an AI-assisted pointer.
+
 ---
 
 ### 🚀 Featured Projects
@@ -32,7 +34,7 @@ I am a software developer primarily focusing on backend systems, web, mobile, an
       <h4><a href="https://github.com/0xREISUB/yurtyemek">🍲 Yurtta ne var?</a> · <a href="https://menu.reisub.xyz">live</a></h4>
       Daily dorm menu app. Students snap the weekly menu on the wall, an AI vision model splits it into days, and everyone can see, rate and comment.
       <br><br>
-      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>MongoDB</code> <code>Gemini</code> <code>Docker</code>
+      <code>🤖 AI vision</code> <code>Gemini</code> <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>MongoDB</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/0xREISUB/REISUB_Meeting"><img src="assets/reisub-meeting.webp" alt="REISUB Meeting"></a>
@@ -48,7 +50,7 @@ I am a software developer primarily focusing on backend systems, web, mobile, an
       <h4><a href="https://github.com/0xREISUB/magic-cursor">✦ Magic Cursor</a></h4>
       A context-aware, AI-assisted pointer for the Linux desktop. Wiggle the mouse, hover anything on screen, and get one-click actions or ask an AI about it.
       <br><br>
-      <code>Python</code> <code>Linux</code> <code>X11 / GNOME</code> <code>Tesseract OCR</code>
+      <code>🤖 LLM</code> <code>Groq</code> <code>Tesseract OCR</code> <code>Python</code> <code>X11 / GNOME</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/0xREISUB/material-weather"><img src="assets/material-weather.webp" alt="Material Weather"></a>
@@ -78,6 +80,16 @@ I am a software developer primarily focusing on backend systems, web, mobile, an
 
 <table>
   <tr>
+    <td><b>🤖 AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" height="28">
+      <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" alt="Groq" height="28">
+      <img src="https://img.shields.io/badge/Vision_LLMs-4B32C3?style=for-the-badge&logoColor=white" alt="Vision LLMs" height="28">
+      <img src="https://img.shields.io/badge/Tesseract_OCR-3D7AB8?style=for-the-badge&logoColor=white" alt="Tesseract OCR" height="28">
+      <img src="https://img.shields.io/badge/Prompt_Engineering-111827?style=for-the-badge&logoColor=white" alt="Prompt engineering" height="28">
+    </td>
+  </tr>
+  <tr>
     <td><b>Languages</b></td>
     <td><img src="https://skillicons.dev/icons?i=c,java,py,ts,js,go,dart,php&perline=10" alt="C, Java, Python, TypeScript, JavaScript, Go, Dart, PHP" height="48"></td>
   </tr>
@@ -99,7 +111,13 @@ I am a software developer primarily focusing on backend systems, web, mobile, an
   </tr>
 </table>
 
-#### 🧠 Current Focus
+#### 🧠 Current Focus: AI
+
+- 👁️ **Vision models in real apps:** Turning photos and screens into structured data, like menu tables read by Gemini and validated before they go live.
+- 🧩 **LLM engineering:** Prompt design, structured JSON outputs, validating model answers, and falling back between models and providers when one is busy.
+- 🖥️ **AI on the desktop:** Context-aware assistants that combine OCR with language models, such as Magic Cursor.
+
+#### ✅ Recently Completed
 
 - 🐍 **Python Deep Dive:** Automation scripts and modern backend architectures with **FastAPI**.
 - 🐧 **Linux Hardening:** Bash scripting and kernel optimization.
