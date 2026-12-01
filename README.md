@@ -76,40 +76,30 @@ I am a software developer primarily focusing on backend systems, web, mobile, an
 
 ### 🛠️ My Tech Stack
 
-#### 🚀 Primary Stack (Proficient)
-<p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL" />
-</p>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,java,py,ts,js,go,dart,php&perline=10" alt="C, Java, Python, TypeScript, JavaScript, Go, Dart, PHP" height="48"></td>
+  </tr>
+  <tr>
+    <td><b>Web &amp; Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind,flask,html,css&perline=10" alt="Next.js, React, Node.js, Tailwind CSS, Flask, HTML, CSS" height="48"></td>
+  </tr>
+  <tr>
+    <td><b>Mobile &amp; Desktop</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,linux&perline=10" alt="Flutter, Linux desktop (GNOME)" height="48"></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&perline=10" alt="PostgreSQL, MongoDB, SQLite" height="48"></td>
+  </tr>
+  <tr>
+    <td><b>DevOps &amp; Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,nginx,git,bash&perline=10" alt="Docker, Nginx, Git, Bash" height="48"></td>
+  </tr>
+</table>
 
-#### 🧰 Familiar Technologies
-<p>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-
-#### 🏗️ Recently Shipped With
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-</p>
-
-#### 🧠 Current Focus & Learning Path
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Linux-48B9C7?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-</p>
+#### 🧠 Current Focus
 
 - 🐍 **Python Deep Dive:** Automation scripts and modern backend architectures with **FastAPI**.
 - 🐧 **Linux Hardening:** Bash scripting and kernel optimization.
