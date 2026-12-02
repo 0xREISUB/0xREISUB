@@ -7,10 +7,7 @@
 I build AI-powered products end to end, from the model and the server to the screen in your hand.
 
 <p>
-  <a href="https://www.linkedin.com/in/24yusufenes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:yusufenes4124@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <img src="https://img.shields.io/badge/Discord-0xreisub-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: 0xreisub">
-</p>
-<p>
-  <img src="https://komarev.com/ghpvc/?username=0xREISUB&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+  <a href="https://www.linkedin.com/in/24yusufenes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <img src="https://img.shields.io/badge/Discord-0xreisub-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: 0xreisub">
 </p>
 
 </div>
@@ -68,6 +65,8 @@ These days my main focus is **AI**: putting vision and language models to work i
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [Paraglide Ops Core](https://github.com/yusuf-ve-eyup/Paraglide-Ops-Core) | Team project: event management for paragliding with real-time pilot geolocation | Full-stack |
+| [PDF Converter Bot](https://github.com/0xREISUB/pdf-converter) | Telegram bot that turns Word, PowerPoint and Excel files into PDF | Python, Docker |
 | [YouTube Video Downloader](https://github.com/0xREISUB/YouTube-Video-Downloader) | Web-based video and playlist downloader with live progress | Python, Flask, Socket.IO |
 | [Motion Sensor Remote Control](https://github.com/0xREISUB/motion-sensor-remote-control) | Detects motion and changes presentation slides | Python |
 | [Soru OCR App](https://github.com/0xREISUB/soru-ocr-app) | Reads text from images with OCR and saves it to a Word file | Python |
@@ -116,12 +115,6 @@ These days my main focus is **AI**: putting vision and language models to work i
 - 👁️ **Vision models in real apps:** Turning photos and screens into structured data, like menu tables read by Gemini and validated before they go live.
 - 🧩 **LLM engineering:** Prompt design, structured JSON outputs, validating model answers, and falling back between models and providers when one is busy.
 - 🖥️ **AI on the desktop:** Context-aware assistants that combine OCR with language models, such as Magic Cursor.
-
-#### ✅ Recently Completed
-
-- 🐍 **Python Deep Dive:** Automation scripts and modern backend architectures with **FastAPI**.
-- 🐧 **Linux Hardening:** Bash scripting and kernel optimization.
-- 💾 **Advanced SQL:** Query optimization and database architecture development.
 
 ---
 
